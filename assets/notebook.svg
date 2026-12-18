@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="804.0 126.0 203.0 173.0" width="203" height="173"><style>
+.tw{animation:tw ease-in-out infinite}@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+.sp{animation:sp 3s ease-in-out infinite}@keyframes sp{0%,100%{transform:scale(.4)}50%{transform:scale(1)}}
+.name{font-family:Georgia,'Times New Roman',serif;font-size:54px;letter-spacing:2px}
+.sub{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;letter-spacing:4px}
+.bob{animation:bob 4s ease-in-out infinite}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.bob2{animation:bob 3.2s ease-in-out infinite .6s}.bob3{animation:bob 3.6s ease-in-out infinite 1.2s}
+.blink,.blink2,.blink3{animation:bl 4.5s infinite}.blink2{animation-delay:1.5s}.blink3{animation-delay:3s}
+@keyframes bl{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}
+.wave{animation:wv 1.6s ease-in-out infinite}@keyframes wv{0%,100%{transform:rotate(0)}50%{transform:rotate(-16deg)}}
+.steam{animation:st 2.4s ease-in-out infinite}@keyframes st{0%{opacity:0;transform:translateY(6px)}40%{opacity:1}100%{opacity:0;transform:translateY(-10px)}}
+.rays{animation:rot 24s linear infinite}@keyframes rot{to{transform:rotate(360deg)}}
+.cur{animation:cu 1.2s steps(1) infinite}@keyframes cu{50%{opacity:.2}}
+
+.rays{animation:rot 24s linear infinite}@keyframes rot{to{transform:rotate(360deg)}}</style><defs><radialGradient id="cg" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#3b2a75"/><stop offset="1" stop-color="#15102e"/></radialGradient></defs><rect x="806.0" y="128.0" width="199.0" height="169.0" rx="24" fill="url(#cg)" stroke="#7a5cc4" stroke-width="3"/><g class="bob3">
+<path d="M846,240 C836,244 832,252 834,258" stroke="#1a1033" stroke-width="6" fill="none" stroke-linecap="round"/><g transform="translate(834 264) rotate(185) scale(0.8)"><path d="M-12,4 C-17,-9 -9,-18 0,-16 C5,-24 15,-21 13,-12 C19,-10 18,1 13,4 C11,12 -7,13 -12,4 Z" fill="#fff" stroke="#1a1033" stroke-width="4" stroke-linejoin="round"/><path d="M-4,-7 L2,-3 M0,-12 L6,-7" stroke="#1a1033" stroke-width="3" stroke-linecap="round"/><rect x="-13" y="4" width="22" height="9" rx="4" fill="#fff" stroke="#1a1033" stroke-width="4" transform="rotate(-15)"/></g>
+<path d="M952,236 C966,232 972,220 970,208" stroke="#1a1033" stroke-width="6" fill="none" stroke-linecap="round"/><g transform="translate(970 198) rotate(10) scale(0.9)"><path d="M-12,4 C-17,-9 -9,-18 0,-16 C5,-24 15,-21 13,-12 C19,-10 18,1 13,4 C11,12 -7,13 -12,4 Z" fill="#fff" stroke="#1a1033" stroke-width="4" stroke-linejoin="round"/><path d="M-4,-7 L2,-3 M0,-12 L6,-7" stroke="#1a1033" stroke-width="3" stroke-linecap="round"/><rect x="-13" y="4" width="22" height="9" rx="4" fill="#fff" stroke="#1a1033" stroke-width="4" transform="rotate(-15)"/></g>
+<rect x="852" y="156" width="104" height="74" rx="12" fill="#f2849a" stroke="#1a1033" stroke-width="6"/>
+<rect x="864" y="166" width="80" height="54" rx="6" fill="#fff6e3" stroke="#1a1033" stroke-width="3.5"/>
+<g class="blink3" style="transform-origin:904px 190px"><ellipse cx="893.0" cy="190" rx="11" ry="14" fill="#fff" stroke="#1a1033" stroke-width="4"/><ellipse cx="895.0" cy="192.7" rx="6.4" ry="9.2" fill="#1a1033"/><ellipse cx="892.6" cy="188.2" rx="2.2" ry="3.1" fill="#fff"/><ellipse cx="915.0" cy="190" rx="11" ry="14" fill="#fff" stroke="#1a1033" stroke-width="4"/><ellipse cx="917.0" cy="192.7" rx="6.4" ry="9.2" fill="#1a1033"/><ellipse cx="914.6" cy="188.2" rx="2.2" ry="3.1" fill="#fff"/></g><ellipse cx="880" cy="206" rx="5" ry="3.5" fill="#f2849a" opacity=".8"/><ellipse cx="928" cy="206" rx="5" ry="3.5" fill="#f2849a" opacity=".8"/>
+<path d="M896,210 Q904,216 912,210" stroke="#1a1033" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<text x="868" y="178" font-family="monospace" font-size="10" fill="#7a4fbf" font-weight="bold" class="cur">&lt;/&gt;</text>
+<path d="M838,230 L970,230 L958,252 Q956,258 948,258 L860,258 Q852,258 850,252 Z" fill="#e5637d" stroke="#1a1033" stroke-width="6" stroke-linejoin="round"/>
+<path d="M866,240 h76 M872,248 h64" stroke="#1a1033" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 4"/>
+</g></svg>

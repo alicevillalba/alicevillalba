@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="814.0 -4.0 198.0 178.0" width="198" height="178"><style>
+.tw{animation:tw ease-in-out infinite}@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+.sp{animation:sp 3s ease-in-out infinite}@keyframes sp{0%,100%{transform:scale(.4)}50%{transform:scale(1)}}
+.name{font-family:Georgia,'Times New Roman',serif;font-size:54px;letter-spacing:2px}
+.sub{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;letter-spacing:4px}
+.bob{animation:bob 4s ease-in-out infinite}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.bob2{animation:bob 3.2s ease-in-out infinite .6s}.bob3{animation:bob 3.6s ease-in-out infinite 1.2s}
+.blink,.blink2,.blink3{animation:bl 4.5s infinite}.blink2{animation-delay:1.5s}.blink3{animation-delay:3s}
+@keyframes bl{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}
+.wave{animation:wv 1.6s ease-in-out infinite}@keyframes wv{0%,100%{transform:rotate(0)}50%{transform:rotate(-16deg)}}
+.steam{animation:st 2.4s ease-in-out infinite}@keyframes st{0%{opacity:0;transform:translateY(6px)}40%{opacity:1}100%{opacity:0;transform:translateY(-10px)}}
+.rays{animation:rot 24s linear infinite}@keyframes rot{to{transform:rotate(360deg)}}
+.cur{animation:cu 1.2s steps(1) infinite}@keyframes cu{50%{opacity:.2}}
+
+.rays{animation:rot 24s linear infinite}@keyframes rot{to{transform:rotate(360deg)}}</style><defs><radialGradient id="cg" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#3b2a75"/><stop offset="1" stop-color="#15102e"/></radialGradient></defs><rect x="816.0" y="-2.0" width="194.0" height="174.0" rx="24" fill="url(#cg)" stroke="#7a5cc4" stroke-width="3"/><g class="bob2">
+<g class="wave" style="transform-origin:952px 70px"><path d="M948,70 C960,66 966,58 968,48" stroke="#1a1033" stroke-width="6" fill="none" stroke-linecap="round"/><g transform="translate(970 40) rotate(15) scale(1)"><path d="M-12,4 C-17,-9 -9,-18 0,-16 C5,-24 15,-21 13,-12 C19,-10 18,1 13,4 C11,12 -7,13 -12,4 Z" fill="#fff" stroke="#1a1033" stroke-width="4" stroke-linejoin="round"/><path d="M-4,-7 L2,-3 M0,-12 L6,-7" stroke="#1a1033" stroke-width="3" stroke-linecap="round"/><rect x="-13" y="4" width="22" height="9" rx="4" fill="#fff" stroke="#1a1033" stroke-width="4" transform="rotate(-15)"/></g></g>
+<path d="M858,72 C842,80 838,98 842,112" stroke="#1a1033" stroke-width="6" fill="none" stroke-linecap="round"/><g transform="translate(842 120) rotate(170) scale(0.95)"><path d="M-12,4 C-17,-9 -9,-18 0,-16 C5,-24 15,-21 13,-12 C19,-10 18,1 13,4 C11,12 -7,13 -12,4 Z" fill="#fff" stroke="#1a1033" stroke-width="4" stroke-linejoin="round"/><path d="M-4,-7 L2,-3 M0,-12 L6,-7" stroke="#1a1033" stroke-width="3" stroke-linecap="round"/><rect x="-13" y="4" width="22" height="9" rx="4" fill="#fff" stroke="#1a1033" stroke-width="4" transform="rotate(-15)"/></g>
+<path d="M900.3,31.9 Q905.0,26.0 909.7,31.9 L926.2,52.9 L951.2,62.1 Q958.3,64.7 954.1,70.9 L939.2,93.1 L938.2,119.8 Q937.9,127.3 930.7,125.3 L905.0,118.0 L879.3,125.3 Q872.1,127.3 871.8,119.8 L870.8,93.1 L855.9,70.9 Q851.7,64.7 858.8,62.1 L883.8,52.9 Z" fill="#ffe36e" stroke="#1a1033" stroke-width="6" stroke-linejoin="round"/>
+<g class="blink2" style="transform-origin:905px 80px"><ellipse cx="894.5" cy="80" rx="11" ry="15" fill="#fff" stroke="#1a1033" stroke-width="4"/><ellipse cx="897.5" cy="81.8" rx="6.4" ry="9.9" fill="#1a1033"/><ellipse cx="895.1" cy="77.0" rx="2.2" ry="3.3" fill="#fff"/><ellipse cx="915.5" cy="80" rx="11" ry="15" fill="#fff" stroke="#1a1033" stroke-width="4"/><ellipse cx="918.5" cy="81.8" rx="6.4" ry="9.9" fill="#1a1033"/><ellipse cx="916.1" cy="77.0" rx="2.2" ry="3.3" fill="#fff"/></g>
+<path d="M895,101 Q905,110 916,101" stroke="#1a1033" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="884" cy="98" rx="5" ry="4" fill="#f2849a" opacity=".75"/><ellipse cx="927" cy="98" rx="5" ry="4" fill="#f2849a" opacity=".75"/>
+</g></svg>
