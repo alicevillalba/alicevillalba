@@ -18,28 +18,47 @@ Curso Sistemas de Informação na **PUC Minas**, onde fui Destaque Acadêmico em
 
 <img src="assets/titulo-02.svg" width="100%" alt="No momento">
 
-- <img src="assets/icones/maleta.svg" height="20"> Desenvolvendo o **WMS** da Aglets, do recebimento à expedição
-- <img src="assets/icones/espada.svg" height="20"> Construindo o **Ascendra**, um app que transforma hábitos em RPG
-- <img src="assets/icones/livro.svg" height="20"> Estudando TypeScript, NestJS e Angular
-- <img src="assets/icones/capelo.svg" height="20"> Na reta final da graduação
-- <img src="assets/icones/globo.svg" height="20"> Praticando inglês
+<img src="assets/bichinho.svg" align="left" width="130" alt="">
+
+<img src="assets/icones/maleta.svg" height="20"> Desenvolvendo o **WMS** da Aglets, do recebimento à expedição<br>
+<img src="assets/icones/espada.svg" height="20"> Construindo o **Ascendra**, um app que transforma hábitos em RPG<br>
+<img src="assets/icones/livro.svg" height="20"> Estudando TypeScript, NestJS e Angular<br>
+<img src="assets/icones/capelo.svg" height="20"> Na reta final da graduação<br>
+<img src="assets/icones/globo.svg" height="20"> Praticando inglês
+
+<br clear="left">
 
 <img src="assets/titulo-03.svg" width="100%" alt="Tecnologias">
 
 **No dia a dia**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,jquery,docker,git&theme=dark" height="48" alt="PHP, Laravel, JavaScript, jQuery, Docker, Git">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="48" alt="SQL Server">
+  <img src="https://img.shields.io/badge/PHP-1e1838?style=flat&logo=php&logoColor=8C90D9" height="28" alt="PHP">
+  <img src="https://img.shields.io/badge/Laravel-1e1838?style=flat&logo=laravel&logoColor=FF2D20" height="28" alt="Laravel">
+  <img src="https://img.shields.io/badge/JavaScript-1e1838?style=flat&logo=javascript&logoColor=F7DF1E" height="28" alt="JavaScript">
+  <img src="https://img.shields.io/badge/jQuery-1e1838?style=flat&logo=jquery&logoColor=78CFF5" height="28" alt="jQuery">
+  <img src="https://img.shields.io/badge/SQL%20Server-1e1838?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTU0ODREIiBzdHJva2Utd2lkdGg9IjIuMiI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjgiIHJ5PSIzIi8%2BPHBhdGggZD0iTTQgNXYxNGMwIDEuNyAzLjYgMyA4IDNzOC0xLjMgOC0zVjUiLz48cGF0aCBkPSJNNCAxMmMwIDEuNyAzLjYgMyA4IDNzOC0xLjMgOC0zIi8%2BPC9nPjwvc3ZnPg%3D%3D&logoColor=E5484D" height="28" alt="SQL Server">
+  <img src="https://img.shields.io/badge/Docker-1e1838?style=flat&logo=docker&logoColor=2496ED" height="28" alt="Docker">
+  <img src="https://img.shields.io/badge/Git-1e1838?style=flat&logo=git&logoColor=F05032" height="28" alt="Git">
 </p>
 
 **Já trabalhei com**
 
-<img src="https://skillicons.dev/icons?i=java,spring,py,react&theme=dark" height="48" alt="Java, Spring, Python, React">
+<p>
+  <img src="https://img.shields.io/badge/Java-1e1838?style=flat&logo=openjdk&logoColor=F89820" height="28" alt="Java">
+  <img src="https://img.shields.io/badge/Spring%20Boot-1e1838?style=flat&logo=springboot&logoColor=6DB33F" height="28" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Python-1e1838?style=flat&logo=python&logoColor=FFD43B" height="28" alt="Python">
+  <img src="https://img.shields.io/badge/React-1e1838?style=flat&logo=react&logoColor=61DAFB" height="28" alt="React">
+</p>
 
 **Aprendendo**
 
-<img src="https://skillicons.dev/icons?i=ts,nestjs,angular,postgres&theme=dark" height="48" alt="TypeScript, NestJS, Angular, PostgreSQL">
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-1e1838?style=flat&logo=typescript&logoColor=3178C6" height="28" alt="TypeScript">
+  <img src="https://img.shields.io/badge/NestJS-1e1838?style=flat&logo=nestjs&logoColor=E0234E" height="28" alt="NestJS">
+  <img src="https://img.shields.io/badge/Angular-1e1838?style=flat&logo=angular&logoColor=F64E6E" height="28" alt="Angular">
+  <img src="https://img.shields.io/badge/PostgreSQL-1e1838?style=flat&logo=postgresql&logoColor=699EEB" height="28" alt="PostgreSQL">
+</p>
 
 <img src="assets/titulo-04.svg" width="100%" alt="Projetos em destaque">
 
@@ -54,31 +73,15 @@ Meu TCC: compara Regressão Logística, Random Forest e XGBoost na estimativa da
 
 <img src="assets/titulo-05.svg" width="100%" alt="Fora do código">
 
-<details>
-<summary><img src="assets/icones/pergaminho.svg" height="20"> <b>Ficha de personagem</b> (clique para abrir)</summary>
-
-<br>
-
-| | |
-|---|---|
-| **Classe** | Desenvolvedora Full Stack |
-| **Nível** | 22 |
-| **Base** | Contagem, MG |
-| **Atributos** | Lógica ▰▰▰▰▱ · Curiosidade ▰▰▰▰▰ · Paciência com bug ▰▰▰▱▱ |
-| **Inventário** | PHP, Laravel, SQL Server, Docker e café |
-| **Trilha sonora** | Iron Maiden, System of a Down, The Strokes, Arctic Monkeys |
-| **Lore favorita** | The Last of Us, Game of Thrones, O Senhor dos Anéis, Pokémon |
-| **Habilidades passivas** | Crochê, xadrez, sudoku e violão |
-
-</details>
+<img src="assets/ficha.svg" width="100%" alt="Ficha de personagem: Desenvolvedora Full Stack, nível 22, de Contagem (MG). Atributos: lógica 8, curiosidade 10, criatividade 9, organização 8, paciência com bug 6. Trilha sonora: Iron Maiden, System of a Down, The Strokes e Arctic Monkeys. Lore favorita: The Last of Us, Game of Thrones, O Senhor dos Anéis e Pokémon. Missões secundárias: crochê, desenho, xadrez, sudoku, ukulele e leitura.">
 
 <img src="assets/titulo-06.svg" width="100%" alt="Contato">
 
-<img src="assets/netuno.svg" align="right" width="120" alt="">
+<img src="assets/netuno.svg" align="left" width="120" alt="">
 
 Sempre aberta a trocar ideias sobre desenvolvimento, sistemas corporativos e novidades do mundo dev <img src="assets/icones/brilho.svg" height="20">
 
-<a href="https://www.linkedin.com/in/alice-machado-dev/"><img src="https://img.shields.io/badge/LinkedIn-alice--machado--dev-7a5cc4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:alicemvillalba@gmail.com"><img src="https://img.shields.io/badge/E--mail-alicemvillalba@gmail.com-f2849a?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+<a href="https://www.linkedin.com/in/alice-machado-dev/"><img src="https://skillicons.dev/icons?i=linkedin" height="26"></a>&nbsp; <a href="https://www.linkedin.com/in/alice-machado-dev/">linkedin.com/in/alice-machado-dev</a><br>
+<a href="mailto:alicemvillalba@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="26"></a>&nbsp; <a href="mailto:alicemvillalba@gmail.com">alicemvillalba@gmail.com</a>
 
-<br clear="right">
+<br clear="left">
