@@ -69,10 +69,11 @@ Curso Sistemas de Informação na **PUC Minas**, onde fui Destaque Acadêmico em
 Meu TCC: compara Regressão Logística, Random Forest e XGBoost na estimativa da probabilidade de vencimento de lotes perecíveis, com foco em farmacêuticos. Os modelos são comparados a uma regra inspirada no FEFO, com validação por produto e temporal e explicabilidade com SHAP.
 
 <br clear="right">
+<br>
 
 <img src="assets/titulo-05.svg" width="100%" alt="Fora do código">
 
-<img src="assets/ficha.svg" width="100%" alt="Ficha de personagem: Desenvolvedora Full Stack, nível 22, de Contagem (MG). Atributos: lógica 8, curiosidade 10, criatividade 9, organização 8, paciência com bug 6. Trilha sonora: Iron Maiden, System of a Down, The Strokes e Arctic Monkeys. Mundos favoritos: The Last of Us, Game of Thrones, O Senhor dos Anéis e Pokémon. missões secundárias: Crochê, Desenho, Xadrez, Sudoku, Ukulele e Leitura.">
+<img src="assets/ficha.svg" width="100%" alt="Ficha de personagem: Desenvolvedora Full Stack, nível 22, de Contagem (MG). Atributos: lógica 9, curiosidade 10, criatividade 9, organização 8, paciência com bug 6. Trilha sonora: Iron Maiden, System of a Down, The Strokes e Arctic Monkeys. Mundos favoritos: The Last of Us, Game of Thrones, O Senhor dos Anéis e Pokémon. Missões secundárias: Crochê, Desenho, Xadrez, Sudoku, Ukulele e Leitura.">
 
 <img src="assets/titulo-06.svg" width="100%" alt="Contato">
 
