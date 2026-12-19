@@ -33,31 +33,31 @@ Curso Sistemas de Informação na **PUC Minas**, onde fui Destaque Acadêmico em
 **No dia a dia**
 
 <p>
-  <img src="https://img.shields.io/badge/PHP-1e1838?style=flat&logo=php&logoColor=8C90D9" height="28" alt="PHP">
-  <img src="https://img.shields.io/badge/Laravel-1e1838?style=flat&logo=laravel&logoColor=FF2D20" height="28" alt="Laravel">
-  <img src="https://img.shields.io/badge/JavaScript-1e1838?style=flat&logo=javascript&logoColor=F7DF1E" height="28" alt="JavaScript">
-  <img src="https://img.shields.io/badge/jQuery-1e1838?style=flat&logo=jquery&logoColor=78CFF5" height="28" alt="jQuery">
-  <img src="https://img.shields.io/badge/SQL%20Server-1e1838?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTU0ODREIiBzdHJva2Utd2lkdGg9IjIuMiI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjgiIHJ5PSIzIi8%2BPHBhdGggZD0iTTQgNXYxNGMwIDEuNyAzLjYgMyA4IDNzOC0xLjMgOC0zVjUiLz48cGF0aCBkPSJNNCAxMmMwIDEuNyAzLjYgMyA4IDNzOC0xLjMgOC0zIi8%2BPC9nPjwvc3ZnPg%3D%3D&logoColor=E5484D" height="28" alt="SQL Server">
-  <img src="https://img.shields.io/badge/Docker-1e1838?style=flat&logo=docker&logoColor=2496ED" height="28" alt="Docker">
-  <img src="https://img.shields.io/badge/Git-1e1838?style=flat&logo=git&logoColor=F05032" height="28" alt="Git">
+  <img src="https://img.shields.io/badge/PHP-1e1838?style=flat&logo=php&logoColor=8C90D9" height="34" alt="PHP">
+  <img src="https://img.shields.io/badge/Laravel-1e1838?style=flat&logo=laravel&logoColor=FF2D20" height="34" alt="Laravel">
+  <img src="https://img.shields.io/badge/JavaScript-1e1838?style=flat&logo=javascript&logoColor=F7DF1E" height="34" alt="JavaScript">
+  <img src="https://img.shields.io/badge/jQuery-1e1838?style=flat&logo=jquery&logoColor=78CFF5" height="34" alt="jQuery">
+  <img src="https://img.shields.io/badge/SQL%20Server-1e1838?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTU0ODREIiBzdHJva2Utd2lkdGg9IjIuMiI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjgiIHJ5PSIzIi8%2BPHBhdGggZD0iTTQgNXYxNGMwIDEuNyAzLjYgMyA4IDNzOC0xLjMgOC0zVjUiLz48cGF0aCBkPSJNNCAxMmMwIDEuNyAzLjYgMyA4IDNzOC0xLjMgOC0zIi8%2BPC9nPjwvc3ZnPg%3D%3D&logoColor=E5484D" height="34" alt="SQL Server">
+  <img src="https://img.shields.io/badge/Docker-1e1838?style=flat&logo=docker&logoColor=2496ED" height="34" alt="Docker">
+  <img src="https://img.shields.io/badge/Git-1e1838?style=flat&logo=git&logoColor=F05032" height="34" alt="Git">
 </p>
 
 **Já trabalhei com**
 
 <p>
-  <img src="https://img.shields.io/badge/Java-1e1838?style=flat&logo=openjdk&logoColor=F89820" height="28" alt="Java">
-  <img src="https://img.shields.io/badge/Spring%20Boot-1e1838?style=flat&logo=springboot&logoColor=6DB33F" height="28" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Python-1e1838?style=flat&logo=python&logoColor=FFD43B" height="28" alt="Python">
-  <img src="https://img.shields.io/badge/React-1e1838?style=flat&logo=react&logoColor=61DAFB" height="28" alt="React">
+  <img src="https://img.shields.io/badge/Java-1e1838?style=flat&logo=openjdk&logoColor=F89820" height="34" alt="Java">
+  <img src="https://img.shields.io/badge/Spring%20Boot-1e1838?style=flat&logo=springboot&logoColor=6DB33F" height="34" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Python-1e1838?style=flat&logo=python&logoColor=FFD43B" height="34" alt="Python">
+  <img src="https://img.shields.io/badge/React-1e1838?style=flat&logo=react&logoColor=61DAFB" height="34" alt="React">
 </p>
 
 **Aprendendo**
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-1e1838?style=flat&logo=typescript&logoColor=3178C6" height="28" alt="TypeScript">
-  <img src="https://img.shields.io/badge/NestJS-1e1838?style=flat&logo=nestjs&logoColor=E0234E" height="28" alt="NestJS">
-  <img src="https://img.shields.io/badge/Angular-1e1838?style=flat&logo=angular&logoColor=F64E6E" height="28" alt="Angular">
-  <img src="https://img.shields.io/badge/PostgreSQL-1e1838?style=flat&logo=postgresql&logoColor=699EEB" height="28" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/TypeScript-1e1838?style=flat&logo=typescript&logoColor=3178C6" height="34" alt="TypeScript">
+  <img src="https://img.shields.io/badge/NestJS-1e1838?style=flat&logo=nestjs&logoColor=E0234E" height="34" alt="NestJS">
+  <img src="https://img.shields.io/badge/Angular-1e1838?style=flat&logo=angular&logoColor=F64E6E" height="34" alt="Angular">
+  <img src="https://img.shields.io/badge/PostgreSQL-1e1838?style=flat&logo=postgresql&logoColor=699EEB" height="34" alt="PostgreSQL">
 </p>
 
 <img src="assets/titulo-04.svg" width="100%" alt="Projetos em destaque">
@@ -72,11 +72,11 @@ Meu TCC: compara Regressão Logística, Random Forest e XGBoost na estimativa da
 
 <img src="assets/titulo-05.svg" width="100%" alt="Fora do código">
 
-<img src="assets/ficha.svg" width="100%" alt="Ficha de personagem: Desenvolvedora Full Stack, nível 22, de Contagem (MG). Atributos: lógica 8, curiosidade 10, criatividade 9, organização 8, paciência com bug 6. Trilha sonora: Iron Maiden, System of a Down, The Strokes e Arctic Monkeys. Mundos favoritos: The Last of Us, Game of Thrones, O Senhor dos Anéis e Pokémon. Missões secundárias: crochê, desenho, xadrez, sudoku, ukulele e leitura.">
+<img src="assets/ficha.svg" width="100%" alt="Ficha de personagem: Desenvolvedora Full Stack, nível 22, de Contagem (MG). Atributos: lógica 8, curiosidade 10, criatividade 9, organização 8, paciência com bug 6. Trilha sonora: Iron Maiden, System of a Down, The Strokes e Arctic Monkeys. Mundos favoritos: The Last of Us, Game of Thrones, O Senhor dos Anéis e Pokémon. missões secundárias: Crochê, Desenho, Xadrez, Sudoku, Ukulele e Leitura.">
 
 <img src="assets/titulo-06.svg" width="100%" alt="Contato">
 
-<img src="assets/netuno.svg" align="left" width="120" alt="">
+<img src="assets/netuno.svg" align="left" width="148" alt="">
 
 Sempre aberta a trocar ideias sobre desenvolvimento, sistemas corporativos e novidades do mundo dev <img src="assets/icones/brilho.svg" height="20">
 
