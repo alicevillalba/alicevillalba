@@ -62,10 +62,9 @@ Curso Sistemas de Informação na **PUC Minas**, onde fui Destaque Acadêmico em
 
 <img src="assets/titulo-04.svg" width="100%" alt="Projetos em destaque">
 
-<img src="assets/notebook.svg" align="right" width="130" alt="">
+<a href="https://github.com/alicevillalba/tcc-vencimento-lotes"><img src="assets/projeto-tcc.svg" width="100%" alt="Previsão de vencimento de lotes · Python, Machine Learning, SHAP · ver repositório"></a>
 
-### <img src="assets/icones/pilula.svg" height="24"> [Previsão de vencimento de lotes](https://github.com/alicevillalba/tcc-vencimento-lotes)
-`Python` · `Machine Learning` · `SHAP`
+<img src="assets/notebook.svg" align="right" width="130" alt="">
 
 Meu TCC: compara Regressão Logística, Random Forest e XGBoost na estimativa da probabilidade de vencimento de lotes perecíveis, com foco em farmacêuticos. Os modelos são comparados a uma regra inspirada no FEFO, com validação por produto e temporal e explicabilidade com SHAP.
 
@@ -73,7 +72,7 @@ Meu TCC: compara Regressão Logística, Random Forest e XGBoost na estimativa da
 
 <img src="assets/titulo-05.svg" width="100%" alt="Fora do código">
 
-<img src="assets/ficha.svg" width="100%" alt="Ficha de personagem: Desenvolvedora Full Stack, nível 22, de Contagem (MG). Atributos: lógica 8, curiosidade 10, criatividade 9, organização 8, paciência com bug 6. Trilha sonora: Iron Maiden, System of a Down, The Strokes e Arctic Monkeys. Lore favorita: The Last of Us, Game of Thrones, O Senhor dos Anéis e Pokémon. Missões secundárias: crochê, desenho, xadrez, sudoku, ukulele e leitura.">
+<img src="assets/ficha.svg" width="100%" alt="Ficha de personagem: Desenvolvedora Full Stack, nível 22, de Contagem (MG). Atributos: lógica 8, curiosidade 10, criatividade 9, organização 8, paciência com bug 6. Trilha sonora: Iron Maiden, System of a Down, The Strokes e Arctic Monkeys. Mundos favoritos: The Last of Us, Game of Thrones, O Senhor dos Anéis e Pokémon. Missões secundárias: crochê, desenho, xadrez, sudoku, ukulele e leitura.">
 
 <img src="assets/titulo-06.svg" width="100%" alt="Contato">
 
@@ -81,7 +80,8 @@ Meu TCC: compara Regressão Logística, Random Forest e XGBoost na estimativa da
 
 Sempre aberta a trocar ideias sobre desenvolvimento, sistemas corporativos e novidades do mundo dev <img src="assets/icones/brilho.svg" height="20">
 
-<a href="https://www.linkedin.com/in/alice-machado-dev/"><img src="https://skillicons.dev/icons?i=linkedin" height="26"></a>&nbsp; <a href="https://www.linkedin.com/in/alice-machado-dev/">linkedin.com/in/alice-machado-dev</a><br>
-<a href="mailto:alicemvillalba@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="26"></a>&nbsp; <a href="mailto:alicemvillalba@gmail.com">alicemvillalba@gmail.com</a>
+<a href="https://www.linkedin.com/in/alice-machado-dev/"><img src="https://skillicons.dev/icons?i=linkedin" height="36" alt="LinkedIn"></a>&nbsp;<a href="https://www.linkedin.com/in/alice-machado-dev/"><img src="assets/btn-linkedin.svg" height="36" alt="linkedin.com/in/alice-machado-dev"></a>
+
+<a href="mailto:alicemvillalba@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="36" alt="E-mail"></a>&nbsp;<a href="mailto:alicemvillalba@gmail.com"><img src="assets/btn-email.svg" height="36" alt="alicemvillalba@gmail.com"></a>
 
 <br clear="left">
