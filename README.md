@@ -33,31 +33,31 @@ Curso Sistemas de Informação na **PUC Minas**, onde fui Destaque Acadêmico em
 **No dia a dia**
 
 <p>
-  <img src="https://img.shields.io/badge/PHP-1e1838?style=for-the-badge&logo=php&logoColor=8C90D9" height="30" alt="PHP">
-  <img src="https://img.shields.io/badge/Laravel-1e1838?style=for-the-badge&logo=laravel&logoColor=FF2D20" height="30" alt="Laravel">
-  <img src="https://img.shields.io/badge/JavaScript-1e1838?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height="30" alt="JavaScript">
-  <img src="https://img.shields.io/badge/jQuery-1e1838?style=for-the-badge&logo=jquery&logoColor=78CFF5" height="30" alt="jQuery">
-  <img src="https://img.shields.io/badge/SQL%20Server-1e1838?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTU0ODREIiBzdHJva2Utd2lkdGg9IjIuMiI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjgiIHJ5PSIzIi8%2BPHBhdGggZD0iTTQgNXYxNGMwIDEuNyAzLjYgMyA4IDNzOC0xLjMgOC0zVjUiLz48cGF0aCBkPSJNNCAxMmMwIDEuNyAzLjYgMyA4IDNzOC0xLjMgOC0zIi8%2BPC9nPjwvc3ZnPg%3D%3D&logoColor=E5484D" height="30" alt="SQL Server">
-  <img src="https://img.shields.io/badge/Docker-1e1838?style=for-the-badge&logo=docker&logoColor=2496ED" height="30" alt="Docker">
-  <img src="https://img.shields.io/badge/Git-1e1838?style=for-the-badge&logo=git&logoColor=F05032" height="30" alt="Git">
+  <img src="https://img.shields.io/badge/PHP-1e1838?style=flat&logo=php&logoColor=8C90D9" width="68" alt="PHP">
+  <img src="https://img.shields.io/badge/Laravel-1e1838?style=flat&logo=laravel&logoColor=FF2D20" width="94" alt="Laravel">
+  <img src="https://img.shields.io/badge/JavaScript-1e1838?style=flat&logo=javascript&logoColor=F7DF1E" width="115" alt="JavaScript">
+  <img src="https://img.shields.io/badge/jQuery-1e1838?style=flat&logo=jquery&logoColor=78CFF5" width="89" alt="jQuery">
+  <img src="https://img.shields.io/badge/SQL%20Server-1e1838?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTU0ODREIiBzdHJva2Utd2lkdGg9IjIuMiI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjgiIHJ5PSIzIi8%2BPHBhdGggZD0iTTQgNXYxNGMwIDEuNyAzLjYgMyA4IDNzOC0xLjMgOC0zVjUiLz48cGF0aCBkPSJNNCAxMmMwIDEuNyAzLjYgMyA4IDNzOC0xLjMgOC0zIi8%2BPC9nPjwvc3ZnPg%3D%3D&logoColor=E5484D" width="124" alt="SQL Server">
+  <img src="https://img.shields.io/badge/Docker-1e1838?style=flat&logo=docker&logoColor=2496ED" width="92" alt="Docker">
+  <img src="https://img.shields.io/badge/Git-1e1838?style=flat&logo=git&logoColor=F05032" width="60" alt="Git">
 </p>
 
 **Já trabalhei com**
 
 <p>
-  <img src="https://img.shields.io/badge/Java-1e1838?style=for-the-badge&logo=openjdk&logoColor=F89820" height="30" alt="Java">
-  <img src="https://img.shields.io/badge/Spring%20Boot-1e1838?style=for-the-badge&logo=springboot&logoColor=6DB33F" height="30" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Python-1e1838?style=for-the-badge&logo=python&logoColor=FFD43B" height="30" alt="Python">
-  <img src="https://img.shields.io/badge/React-1e1838?style=for-the-badge&logo=react&logoColor=61DAFB" height="30" alt="React">
+  <img src="https://img.shields.io/badge/Java-1e1838?style=flat&logo=openjdk&logoColor=F89820" width="70" alt="Java">
+  <img src="https://img.shields.io/badge/Spring%20Boot-1e1838?style=flat&logo=springboot&logoColor=6DB33F" width="128" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Python-1e1838?style=flat&logo=python&logoColor=FFD43B" width="91" alt="Python">
+  <img src="https://img.shields.io/badge/React-1e1838?style=flat&logo=react&logoColor=61DAFB" width="81" alt="React">
 </p>
 
 **Aprendendo**
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-1e1838?style=for-the-badge&logo=typescript&logoColor=3178C6" height="30" alt="TypeScript">
-  <img src="https://img.shields.io/badge/NestJS-1e1838?style=for-the-badge&logo=nestjs&logoColor=E0234E" height="30" alt="NestJS">
-  <img src="https://img.shields.io/badge/Angular-1e1838?style=for-the-badge&logo=angular&logoColor=F64E6E" height="30" alt="Angular">
-  <img src="https://img.shields.io/badge/PostgreSQL-1e1838?style=for-the-badge&logo=postgresql&logoColor=699EEB" height="30" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/TypeScript-1e1838?style=flat&logo=typescript&logoColor=3178C6" width="118" alt="TypeScript">
+  <img src="https://img.shields.io/badge/NestJS-1e1838?style=flat&logo=nestjs&logoColor=E0234E" width="87" alt="NestJS">
+  <img src="https://img.shields.io/badge/Angular-1e1838?style=flat&logo=angular&logoColor=F64E6E" width="98" alt="Angular">
+  <img src="https://img.shields.io/badge/PostgreSQL-1e1838?style=flat&logo=postgresql&logoColor=699EEB" width="126" alt="PostgreSQL">
 </p>
 
 <img src="assets/titulo-04.svg" width="100%" alt="Projetos em destaque">
